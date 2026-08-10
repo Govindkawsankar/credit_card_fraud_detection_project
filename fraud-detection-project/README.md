@@ -59,6 +59,8 @@ The plot below compares the Precision-Recall performance across all five evaluat
 
 
 
+## 🗂️ Project Structure
+Plaintext
 fraud-detection-project/
 ├── notebooks/
 │   └── 01_eda_and_baseline.ipynb   # Complete experimentation & model research pipeline
@@ -74,8 +76,7 @@ fraud-detection-project/
 ├── api.py                           # Production FastAPI server (/predict endpoint)
 ├── app.py                           # Interactive Streamlit dashboard with SHAP
 └── requirements.txt                 # Python dependencies
-
-🧪 Methodology
+## 🧪 Methodology
 1.Baseline Model: Logistic Regression trained on raw, imbalanced data.
 
 2.Resampling: SMOTE synthetic oversampling combined with Random Forest.
