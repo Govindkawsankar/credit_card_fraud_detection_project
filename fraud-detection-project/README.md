@@ -29,7 +29,8 @@ Evaluated on the Kaggle Credit Card Fraud dataset (**284,807 transactions, 0.173
 The plot below compares the Precision-Recall performance across all five evaluated approaches, highlighting the superiority of **Class-Weighted XGBoost**:
 
 <p align="center">
-  <img src="results/pr_curve_comparison.png" alt="Precision-Recall Curves Model Comparison" width="750"/>
+  <img width="919" height="817" alt="pr_curve_comparison" src="https://github.com/user-attachments/assets/d1528003-262a-4ae1-8546-841ed1c2f04f" />
+
 </p>
 
 ### 💡 Key Findings
@@ -58,4 +59,31 @@ The plot below compares the Precision-Recall performance across all five evaluat
 
 
 
+fraud-detection-project/
+├── notebooks/
+│   └── 01_eda_and_baseline.ipynb   # Complete experimentation & model research pipeline
+├── src/
+│   ├── data_utils.py                # Data loading, scaling, and train-test splits
+│   ├── resampling.py                # SMOTE, undersampling, and weight utilities
+│   └── evaluate.py                  # Metrics evaluation and PR-curve generation
+├── papers/
+│   └── reading_list.md              # Research notes and literature reviews
+├── results/
+│   ├── pr_curve_comparison.png      # Precision-Recall curves plot
+│   └── xgb_fraud_model.pkl          # Saved XGBoost production model
+├── api.py                           # Production FastAPI server (/predict endpoint)
+├── app.py                           # Interactive Streamlit dashboard with SHAP
+└── requirements.txt                 # Python dependencies
 
+🧪 Methodology
+1.Baseline Model: Logistic Regression trained on raw, imbalanced data.
+
+2.Resampling: SMOTE synthetic oversampling combined with Random Forest.
+
+3.Cost-Sensitive Learning: Class-weighted Random Forest and XGBoost utilizing scale_pos_weight.
+
+4.Anomaly Detection: Unsupervised Isolation Forest for benchmark comparison.
+
+5.Validation: 5-fold stratified cross-validation paired with randomized hyperparameter search.
+
+6.Explainability: SHAP (TreeExplainer) feature attribution for global and local decision explanations.
