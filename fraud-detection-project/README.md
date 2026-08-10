@@ -24,7 +24,8 @@ Five modeling approaches were trained and evaluated on the [Kaggle Credit Card F
 - **Unsupervised anomaly detection performs poorly** (PR-AUC 0.192) — fraud in this dataset isn't a clean statistical outlier, so supervised learning has a real advantage.
 - **SHAP analysis** shows individual predictions are explainable even with anonymized (PCA-transformed) features.
 
-![PR Curve Comparison](results/pr_curve_comparison.png)
+![PR Curve Comparison](<img width="919" height="817" alt="image" src="https://github.com/user-attachments/assets/fb468384-93d4-46fc-a56a-fe6df922aacd" />
+)
 
 ---
 
