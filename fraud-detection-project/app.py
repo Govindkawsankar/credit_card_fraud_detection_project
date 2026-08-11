@@ -22,12 +22,12 @@ st.set_page_config(page_title="Fraud Detection", page_icon="🔍", layout="wide"
 # ============================================================
 @st.cache_resource
 def load_model():
-    return joblib.load("results/xgb_fraud_model.pkl")
+    return joblib.load(os.path.join(BASE_DIR, "results", "xgb_fraud_model.pkl"))
 
 @st.cache_data
 def load_test_data():
-    X_test = pd.read_csv("results/X_test_sample.csv", index_col=0)
-    y_test = pd.read_csv("results/y_test_sample.csv", index_col=0)["Class"]
+    X_test = pd.read_csv(os.path.join(BASE_DIR, "results", "X_test_sample.csv"), index_col=0)
+    y_test =  pd.read_csv(os.path.join(BASE_DIR, "results", "y_test_sample.csv"), index_col=0)["Class"]
     return X_test, y_test
 
 model = load_model()
