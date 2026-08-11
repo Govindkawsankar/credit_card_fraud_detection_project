@@ -6,3 +6,8 @@ matplotlib
 seaborn
 xgboost
 jupyter
+shap 
+joblib
+uvicorn
+streamlit
+fastapi
