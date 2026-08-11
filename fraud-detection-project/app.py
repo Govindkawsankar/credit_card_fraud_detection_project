@@ -10,7 +10,8 @@ import shap
 import matplotlib.pyplot as plt
 import random
 import os
-   BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 # ============================================================
 # PAGE CONFIG — sets the browser tab title/icon and page width
